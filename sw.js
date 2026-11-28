@@ -1,5 +1,5 @@
 /* Guarda só a "casca" do app no celular. Os dados continuam na planilha Google. */
-const CACHE = 'meu-caixa-v1';
+const CACHE = 'meu-caixa-v2';
 const ARQS = ['./', 'index.html', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQS))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
